@@ -1,0 +1,23 @@
+# 应用名称
+spring:
+  application:
+    name: demo
+
+  # 数据源配置（连接 MySQL）
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/demo_db?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: 400800
+
+# 服务器端口（默认8080）
+server:
+  port: 8080
+
+# MyBatis 配置（如果使用 MyBatis 访问数据库）
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.example.demo.entity
+  configuration:
+    map-underscore-to-camel-case: true
+
